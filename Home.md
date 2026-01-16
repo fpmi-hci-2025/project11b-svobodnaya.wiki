@@ -174,7 +174,7 @@ docker-compose up --build
 |------|----------|-------|
 | Backend Developer | Гончаров С.В. | [@redfox193](https://github.com/redfox193) |
 | Technical Writer & UX-researcher | Довгий А.С. | [@ihuod](https://github.com/ihuod)|
-| Android developer and Team Lead | Игнатчик У.С. | [@ulianych](https://github.com/ulianych)|
+| Android developer & Team Lead | Игнатчик У.С. | [@ulianych](https://github.com/ulianych)|
 
 ---
 
